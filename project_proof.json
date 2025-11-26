@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T11:23:59.574626",
+    "project_folder": "C:\\Users\\ekn\\eliska_2025_11_26",
+    "project_folder_hash": "2377432241175db15ba18a043c85820aad313e9f8964baecb619c6cd15137e41",
+    "python_executable": "C:\\Users\\ekn\\eliska_2025_11_26\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "172.16.2.177",
+    "unique_token": "7e26c5a05b5a1a254a0210d2f45d4938451e415397581b1fbc3fd9ee024d2434",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD"
+    }
+}
